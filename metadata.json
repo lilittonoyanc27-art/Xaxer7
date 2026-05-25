@@ -1,0 +1,6 @@
+{
+  "name": "Spanish Past Tense Games",
+  "description": "Interactive Spanish learning games of past tenses from Armenian to Spanish, with audio quizzes for Gor and Gayane, optimized for mobile devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
